@@ -123,4 +123,4 @@ SMT 라인의 피더 보관 거치대를 관리하는 프로그램입니다. 고
 - **고객사별 브랜치와 버전 번호**로 배포본을 구분해, 한 고객의 수정이 다른 고객에게 섞이지 않게 관리
 - 빌드가 "0 error"여도 정말 새로 빌드됐는지 확인한다
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_ID)
+![Profile views](https://komarev.com/ghpvc/?username=jjamgod)
